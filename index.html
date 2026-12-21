@@ -10,8 +10,10 @@ section{background:var(--paper);padding:clamp(18px,4vw,30px);border:1px solid va
 .context h4{font-size:16px;letter-spacing:-.02em;margin:4px 0 7px;line-height:1.5}
 .context p{font-size:15px;line-height:1.73;color:var(--ink);margin:0}
 @media(max-width:530px){.context{padding:13px 14px}.context p{line-height:1.67}}
+header span.editions{gap:16px;letter-spacing:0}header .editions a{font-size:13px;display:inline-flex;align-items:center;min-height:32px}
+@media(max-width:380px){header{gap:2px 9px}header span.editions{gap:12px}}
 </style></head><body><main>
-<header><span><svg viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(-40 14 14)"/><ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(40 14 14)"/><circle cx="14" cy="14" r="2" fill="currentColor"/></svg>핵의학 / 개념 복습</span><a href="nm-review.pdf" target="_blank" rel="noopener">요약 2쪽 ↗</a></header>
+<header><span><svg viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(-40 14 14)"/><ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(40 14 14)"/><circle cx="14" cy="14" r="2" fill="currentColor"/></svg>핵의학 / 개념 복습</span><span class="editions"><a href="./latest.html" id="latest">↻ 최신판 열기</a><a href="nm-review.pdf" target="_blank" rel="noopener">요약 2쪽 ↗</a></span></header>
 <h1>형성평가 한 바퀴</h1><p class="muted">핵심 9문항과 보충 9문항 · 정답을 가르는 단서와 감별 포인트</p>
 <nav aria-label="학습 범위"><button data-s="core">핵심 9</button><button data-s="more">보충 9</button><button data-s="all">전체 18</button><button data-s="five">랜덤 5문제</button><button data-s="miss" id="wrong">다시 볼 카드</button></nav>
 <div class="row"><span id="state"></span><span id="ratio"></span></div><progress id="bar" aria-label="회차 진행도"></progress>
