@@ -1,6 +1,6 @@
 # 핵의학 형성평가 복습
 
-[웹 복습](https://sffs123-byte.github.io/nm-review-cards/latest.html) · [기본 개념서](https://sffs123-byte.github.io/nm-review-cards/guide.html?v=r6) · [Anki](https://sffs123-byte.github.io/nm-review-cards/nm-review.apkg?v=r6) · [PDF](https://sffs123-byte.github.io/nm-review-cards/nm-review.pdf?v=r6)
+[웹 복습](https://sffs123-byte.github.io/nm-review-cards/latest.html) · [기본 개념서](https://sffs123-byte.github.io/nm-review-cards/guide.html?v=r7) · [Anki](https://sffs123-byte.github.io/nm-review-cards/nm-review.apkg?v=r7) · [PDF](https://sffs123-byte.github.io/nm-review-cards/nm-review.pdf?v=r7)
 
 - 2026년 2학기 인계 중 문항·답 또는 주제가 확인된 조를 기준으로 최신 조 → 확인 횟수 순으로 정렬합니다. 5조는 개별 문항을 특정할 수 없어 횟수에서 제외했습니다. 원문이나 공식 답안이 아닙니다.
 - 핵심 9문항, 출제 미확인 보충 9문항입니다. 풀던 회차의 완료 기록과 다시 볼 카드는 브라우저에 남습니다. Anki 자체의 복습 일정은 별개입니다.
